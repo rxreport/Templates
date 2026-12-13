@@ -6,6 +6,9 @@ on:
 jobs:
   stale:
     runs-on: ubuntu-26.04
+    permissions:
+      issues: write
+      pull-requests: write
     steps:
       - uses: actions/stale@v11
         with:
